@@ -5,8 +5,6 @@ https://www.lammps.org/
 Author: Alex Greenhalgh
 
 Date: 4/30/2022
-
-Contact: agreenh1@vols.utk.edu, (865) 456-1554
  
 
 The MEAM_workflow directory determines various thermodynamic and structural properties of an interatomic potential file
